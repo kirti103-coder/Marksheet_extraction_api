@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-dotenv
+pytesseract
+Pillow
+google-genai
+httpx
+pymupdf
+pydantic

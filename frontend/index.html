@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Marksheet Extraction UI</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <h2>Marksheet Extraction Tool</h2>
+
+  <div class="api-box">
+    <label>Backend API Base URL:</label>
+    <input id="apiBaseUrl" placeholder="http://127.0.0.1:8000">
+  </div>
+
+  <div class="api-box">
+    <label>API Key:</label>
+    <input id="apiKey" placeholder="MY_SECRET_KEY_123">
+  </div>
+
+  <hr>
+
+  <!-- Single Upload -->
+
+  <section class="card">
+    <h3>Single File Extraction</h3>
+    <input type="file" id="singleFile">
+    <button onclick="uploadSingle()">Extract</button>
+    <pre id="singleResult"></pre>
+  </section>
+
+  <hr>
+
+  <!-- Batch Upload -->
+
+  <section class="card">
+    <h3>Batch Extraction</h3>
+    <input type="file" id="batchFiles" multiple>
+    <button onclick="uploadBatch()">Extract Batch</button>
+    <pre id="batchResult"></pre>
+  </section>
+
+<script src="app.js"></script>
+
+</body>
+</html>
